@@ -1,0 +1,78 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap");
+
+*{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   font-family: "Poppins",sans-serif;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    width: 100%;
+    background: rgb(55, 160, 135);
+}
+
+.box{
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    height: 50%;
+}
+
+.login{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    font-size: 24px;
+    font-weight: 500;
+}
+
+form{
+    /* background: purple; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+form input:first-child{
+    margin-bottom: 10px;
+    width: 300px;
+    height: 40px;
+    border: 1px solid #999;   
+}
+
+form input:nth-child(2){
+    margin-bottom: 10px;
+    width: 300px;
+    height: 40px;
+    border: 1px solid #999;
+}
+
+form .forgot{
+    /* background: purple; */
+    margin-left: -182px;
+    font-size: 14px;
+    text-decoration: none;
+    color: rgb(55, 160, 135);
+}
+
+button{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    width: 300px;
+    height: 40px;
+    background: rgb(55, 160, 135);
+    border: none; 
+    color: #fff;
+    font-size: 16px;
+    font-weight: 400;
+    border-radius: 5px;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+}
